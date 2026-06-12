@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Change this to your name -->
+  <title>Maarten Löhrer — MGI Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <!-- EDIT: Change "MGI Portfolio" to your name or initials if you like -->
+      <a href="#hero" class="nav-logo">MGI Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#visualisations">Visualisations</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO — the big banner at the top
+       ============================================================ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-tag">MSc Geo-information Science · WUR</span>
+
+      <h1 class="hero-name">Maarten Löhrer</h1>
+      <p class="hero-sub">Geo-information Scientist</p>
+
+      <div class="hero-btns">
+        <a href="#visualisations" class="btn btn-primary">View Portfolio</a>
+        <a href="#cv" class="btn btn-outline">See CV</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I am</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+
+        <div class="about-photo-wrap">
+          <img src="assets/photo.jpg" alt="Maarten Löhrer" class="about-photo-img" />
+        </div>
+
+        <div class="about-text">
+          <p class="about-lead">
+            My name is Maarten, I am a first-year MSc student in Geo-information Science at Wageningen University &amp; Research,
+            with a passion for turning complex spatial data into clear, compelling visualisations.
+          </p>
+          <p>
+            Throughout this year I have learned many things, mainly working with remote sensing,
+            and getting more proficient with coding.
+          </p>
+          <p>
+            I have a background in Geography, in specific, using GIS software. I learned this during my Bachelor studies
+            at Aeres Hogeschool. Usage of GIS software is still within my interest field, especially when it is combined
+            with ongoing real world problems, like floodings and increasing heat. These are topics I want to keep working
+            on in the future, and that would also interest me during the writing of my thesis.
+          </p>
+          <div class="about-tags">
+            <span class="tag">GIS</span>
+            <span class="tag">Remote Sensing</span>
+            <span class="tag">Cartography</span>
+            <span class="tag">Python</span>
+            <span class="tag">ArcGIS Pro</span>
+            <span class="tag">QGIS</span>
+            <span class="tag">R</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       VISUALISATIONS
+       Each card needs:
+         1. An image in assets/  (viz1.png, viz2.png, viz3.png)
+         2. A title
+         3. A short description
+         4. The three metadata fields (course, tool, purpose)
+       You can copy-paste a card block to add more visualisations.
+       ============================================================ -->
+  <section id="visualisations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">GRS-34306</span>
+        <h2>Visualisation Portfolio</h2>
+      </div>
+
+      <div class="viz-grid">
+
+
+        <!-- ── VISUALISATION 1 ─────────────────────────────────── -->
+        <article class="viz-card">
+          <div class="viz-img-wrap">
+            <img src="assets/geoscripting.jpg" alt="Mapping the Influence of Mining on Vegetation" />
+          </div>
+          <div class="viz-body">
+            <h3 class="viz-title">Mapping the Influence of Mining on Vegetation</h3>
+            <p class="viz-desc">
+              A group project analysing the impact of the Cerrejón open-pit coal mine in Colombia on
+              surrounding vegetation. Using satellite imagery from 2018–2023, we calculated NDVI
+              (Normalised Difference Vegetation Index) to track vegetation health over time and applied
+              SWIR (Short-Wave Infrared) analysis to investigate active mining areas. The results reveal
+              clear spatial patterns of vegetation loss linked to the expansion of mining operations.
+            </p>
+            <dl class="viz-meta">
+              <div class="meta-row">
+                <dt>Course</dt>
+                <dd>Geoscripting (GRS33806) — Period 1</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Created with</dt>
+                <dd>R, Python</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Purpose</dt>
+                <dd>To investigate and visualise how mining operations influence surrounding vegetation by calculating NDVI and SWIR indices from multi-year satellite imagery.</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+
+        <!-- ── VISUALISATION 2 ─────────────────────────────────── -->
+        <article class="viz-card">
+          <div class="viz-img-wrap">
+            <img class="viz-slide active" src="assets/viz1a.jpg" alt="Proposed Pipeline Route" />
+            <img class="viz-slide" src="assets/viz1b.jpg" alt="Wageningen Lightrail Plan" />
+            <div class="slide-controls">
+              <button class="slide-btn prev" aria-label="Previous image">&#8592;</button>
+              <div class="slide-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+              </div>
+              <button class="slide-btn next" aria-label="Next image">&#8594;</button>
+            </div>
+          </div>
+          <div class="viz-body">
+            <h3 class="viz-title">Optimal Path Analysis — Lightrail &amp; Pipeline Routes</h3>
+            <p class="viz-desc">
+              Two least-cost path analyses produced in ArcGIS Pro Model Builder.
+              The first map shows a proposed lightrail route through Wageningen, visualising land suitability
+              and 9-minute walking zones around stops. The second shows an optimal pipeline route in the
+              Gelderland region, using a cost raster ranging from very low to very high construction cost.
+              Both maps were created as part of a graded group assignment.
+            </p>
+            <dl class="viz-meta">
+              <div class="meta-row">
+                <dt>Course</dt>
+                <dd>Geo-information Tools (GRS20806) — Period 2</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Created with</dt>
+                <dd>ArcGIS Pro, Model Builder</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Purpose</dt>
+                <dd>To determine and communicate optimal infrastructure routes by applying cost raster analysis and least-cost path algorithms to real-world spatial datasets.</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+
+        <!-- ── VISUALISATION 3 ─────────────────────────────────── -->
+        <article class="viz-card">
+          <div class="viz-img-wrap">
+            <img src="assets/AEO.jpg" alt="Urban Heat Island in Phoenix — BFAST Time Series Analysis" />
+          </div>
+          <div class="viz-body">
+            <h3 class="viz-title">Urban Heat Island Intensification in Phoenix, AZ</h3>
+            <p class="viz-desc">
+              A short research paper analysing the urban heat island effect in Phoenix, AZ (2001–2023).
+              Using MODIS satellite data and BFAST time series analysis, I found a clear warming trend
+              in nighttime land surface temperature alongside declining vegetation, confirming an
+              intensifying urban heat island over two decades.
+            </p>
+            <dl class="viz-meta">
+              <div class="meta-row">
+                <dt>Course</dt>
+                <dd>Advanced Earth Observation (GRS32306) — Period 3</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Created with</dt>
+                <dd>R, Google Earth Engine, MODIS (MOD11A2 &amp; MOD13A2), BFAST</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Purpose</dt>
+                <dd>To detect and quantify long-term trends in LST and NDVI in an urbanising desert city, and to demonstrate the link between vegetation loss and urban heat island intensification using time series analysis.</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+
+      </div><!-- /viz-grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CV
+       ============================================================ -->
+  <section id="cv">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Background</span>
+        <h2>Curriculum Vitae</h2>
+      </div>
+
+      <div class="cv-grid">
+
+        <!-- ── EDUCATION ───────────────────────────────────────── -->
+        <div class="cv-block">
+          <h3 class="cv-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+            Education
+          </h3>
+          <div class="cv-timeline">
+
+            <div class="cv-item">
+              <span class="cv-year">2025 – Present</span>
+              <div class="cv-item-body">
+                <strong>Master — Geo-Information Science</strong>
+                <span>WUR, Wageningen</span>
+                <p class="cv-item-desc">Spatial data analysis, remote sensing, machine learning and AI, Python, Bash and R programming, and data collection.</p>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <span class="cv-year">2024 – 2025</span>
+              <div class="cv-item-body">
+                <strong>Minor — Disruptive Events</strong>
+                <span>Avans University of Applied Sciences, Tilburg</span>
+                <p class="cv-item-desc">Crisis communication, risk and scenario analysis, data analysis, and working with diverse stakeholders in high-pressure situations.</p>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <span class="cv-year">2021 – 2025</span>
+              <div class="cv-item-body">
+                <strong>Bachelor — Geo, Media &amp; Design</strong>
+                <span>Aeres University of Applied Sciences, Almere</span>
+                <p class="cv-item-desc">GIS, cartography, and visual communication, with a focus on translating geodata into maps, dashboards, and visual products.</p>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <span class="cv-year">2018 – 2021</span>
+              <div class="cv-item-body">
+                <strong>MBO4 — Aviation Operations Officer</strong>
+                <span>Scheepsvaart &amp; Transport College, Rotterdam</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ── SKILLS ─────────────────────────────────────────── -->
+        <div class="cv-block">
+          <h3 class="cv-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Technical Skills
+          </h3>
+          <div class="skills-list">
+            <div>
+              <div class="skill-group-name">Design</div>
+              <div class="skill-tags">
+                <span class="skill-tag">Photoshop</span>
+                <span class="skill-tag">Illustrator</span>
+                <span class="skill-tag">InDesign</span>
+                <span class="skill-tag">Adobe XD</span>
+                <span class="skill-tag">SketchUp</span>
+              </div>
+            </div>
+            <div>
+              <div class="skill-group-name">GIS &amp; Spatial</div>
+              <div class="skill-tags">
+                <span class="skill-tag">ArcGIS Pro</span>
+                <span class="skill-tag">ArcGIS Online</span>
+                <span class="skill-tag">QGIS</span>
+                <span class="skill-tag">FME</span>
+              </div>
+            </div>
+            <div>
+              <div class="skill-group-name">Programming</div>
+              <div class="skill-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">R</span>
+                <span class="skill-tag">Bash</span>
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+              </div>
+            </div>
+            <div>
+              <div class="skill-group-name">Modelling</div>
+              <div class="skill-tags">
+                <span class="skill-tag">NetLogo</span>
+                <span class="skill-tag">Vensim</span>
+              </div>
+            </div>
+            <div>
+              <div class="skill-group-name">Microsoft 365</div>
+              <div class="skill-tags">
+                <span class="skill-tag">Word</span>
+                <span class="skill-tag">Excel</span>
+                <span class="skill-tag">PowerPoint</span>
+                <span class="skill-tag">Teams</span>
+                <span class="skill-tag">Outlook</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── WORK EXPERIENCE ────────────────────────────────── -->
+        <div class="cv-block">
+          <h3 class="cv-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            Work Experience
+          </h3>
+          <div class="cv-timeline">
+
+            <div class="cv-item">
+              <span class="cv-year">Feb 2025 – Jun 2025</span>
+              <div class="cv-item-body">
+                <strong>Internship — Veiligheidsregio Zeeland</strong>
+                <span>The Netherlands</span>
+                <p class="cv-item-desc">GIS flooding analysis of the province of Zeeland and creating a dashboard about this analysis.</p>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <span class="cv-year">Apr 2024 – Jul 2024</span>
+              <div class="cv-item-body">
+                <strong>Internship — Spatial Decisions</strong>
+                <span>Vietnam</span>
+                <p class="cv-item-desc">GIS flooding analysis in Hanoi and research on sustainability within cities.</p>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <span class="cv-year">Apr 2023 – Oct 2023</span>
+              <div class="cv-item-body">
+                <strong>Internship — Municipality Tholen</strong>
+                <span>The Netherlands</span>
+                <p class="cv-item-desc">GIS analysis and 3D-visualisations.</p>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <span class="cv-year">2016 – 2025</span>
+              <div class="cv-item-body">
+                <strong>Team Leader — Jumbo Bert Slingerland</strong>
+                <span>The Netherlands</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ── CERTIFICATES ───────────────────────────────────── -->
+        <div class="cv-block">
+          <h3 class="cv-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            Certificates
+          </h3>
+          <div class="cv-timeline">
+            <div class="cv-item">
+              <span class="cv-year">Apr 2025</span>
+              <div class="cv-item-body">
+                <strong>IELTS Academic English</strong>
+              </div>
+            </div>
+            <div class="cv-item">
+              <span class="cv-year">Oct 2022</span>
+              <div class="cv-item-body">
+                <strong>SketchUp Certificate</strong>
+              </div>
+            </div>
+            <div class="cv-item">
+              <span class="cv-year">Dec 2020</span>
+              <div class="cv-item-body">
+                <strong>IATA Dangerous Goods Regulations — Category 6</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── LANGUAGES & COMPETENCES ────────────────────────── -->
+        <div class="cv-block">
+          <h3 class="cv-block-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Languages
+          </h3>
+          <ul class="lang-list">
+            <li><span class="lang-name">Dutch</span><span class="lang-level">Native</span></li>
+            <li><span class="lang-name">English</span><span class="lang-level">Fluent</span></li>
+            <li><span class="lang-name">German</span><span class="lang-level">Fluent</span></li>
+            <li><span class="lang-name">Spanish</span><span class="lang-level">Basics</span></li>
+            <li><span class="lang-name">French</span><span class="lang-level">Basics</span></li>
+          </ul>
+
+          <h3 class="cv-block-title" style="margin-top:28px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            Competences
+          </h3>
+          <div class="competence-list">
+            <span class="competence-pill">Flexible</span>
+            <span class="competence-pill">Communicative</span>
+            <span class="competence-pill">Enthusiastic</span>
+            <span class="competence-pill">Team player</span>
+            <span class="competence-pill">Trustworthy</span>
+            <span class="competence-pill">Loyal</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in touch</span>
+        <h2>Contact</h2>
+        <p class="section-desc">Feel free to reach out via any of the platforms below.</p>
+      </div>
+      <div class="contact-cards">
+
+        <a href="https://www.linkedin.com/in/maartenlohrer" target="_blank" rel="noopener" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span>LinkedIn</span>
+          <small>maartenlohrer</small>
+        </a>
+
+        <a href="mailto:maarten.lohrer@wur.nl" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Email</span>
+          <small>maarten.lohrer@wur.nl</small>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="container footer-inner">
+      <span>MSc Geo-information Science · Wageningen University &amp; Research</span>
+      <span>GRS-34306 Visualisation Portfolio</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
